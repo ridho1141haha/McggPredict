@@ -1,0 +1,68 @@
+body {
+    font-family: 'Inter', sans-serif;
+}
+
+/* The script hardcodes some classes, so we'll override them here for a better look */
+
+/* Player input labels and inputs */
+#playerInputs label {
+    font-size: 0.875rem;
+    font-weight: 600;
+    color: #a3b3c6; /* lighter slate */
+}
+
+#playerInputs input {
+    background-color: #1e293b; /* slate-800 */
+    border-color: #334155; /* slate-700 */
+    padding-top: 0.75rem;
+    padding-bottom: 0.75rem;
+}
+
+/* Round selection sections */
+#rounds .space-y-4 {
+    background-color: #1e293b; /* slate-800 */
+    padding: 1.5rem;
+    border-radius: 0.5rem;
+    border: 1px solid #334155; /* slate-700 */
+}
+
+#rounds h3 {
+    border-bottom: 1px solid #334155; /* slate-700 */
+    padding-bottom: 0.75rem;
+    margin-bottom: 1rem;
+}
+
+/* Matchup rows created by makeMatch() */
+#rounds .flex {
+    padding: 1rem;
+    border-radius: 0.5rem;
+    transition: background-color 0.2s;
+}
+
+#rounds .flex:hover {
+    background-color: #283549;
+}
+
+#rounds .flex input, #rounds .flex select {
+    background-color: #0f172a; /* slate-900 */
+    border-color: #334155; /* slate-700 */
+}
+
+/* Output prediction boxes */
+#output pre {
+    background-color: #020617 !important; /* black */
+    color: #5eead4 !important; /* teal-300 */
+    padding: 1.5rem !important;
+    border-radius: 0.5rem !important;
+    border: 1px solid #334155; /* slate-700 */
+    white-space: pre-wrap !important;
+    word-wrap: break-word !important;
+    margin-bottom: 1rem;
+    box-shadow: 0 10px 15px -3px rgba(0,0,0,0.1), 0 4px 6px -2px rgba(0,0,0,0.05);
+}
+
+/* Manual data entry section */
+#output .bg-gray-700 {
+    background-color: #334155 !important; /* slate-700 */
+    border-radius: 0.5rem !important;
+}
